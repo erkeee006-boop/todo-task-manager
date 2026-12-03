@@ -1,0 +1,196 @@
+
+/* 14-АПТА: ПІКІРЛЕР ЖӘНЕ ФАЙЛДАР */
+
+.d14 {
+    max-width: 1200px;
+    margin: auto;
+    color: #293226;
+}
+
+.d14-back {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #65744b;
+    font-weight: 700;
+}
+
+.d14-head,
+.d14-card {
+    padding: 26px;
+    background: #fff;
+    border: 1px solid #e6eae0;
+    border-radius: 16px;
+    box-shadow: 0 5px 22px rgba(34,47,29,.04);
+}
+
+.d14-head {
+    margin-bottom: 20px;
+}
+
+.d14-eyebrow {
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    color: #8e9c82;
+    font-weight: 800;
+}
+
+.d14-head h1 {
+    font-size: 28px;
+    overflow-wrap: anywhere;
+    margin: 8px 0;
+}
+
+.d14-head p {
+    color: #6d7866;
+    overflow-wrap: anywhere;
+}
+
+.d14-head small {
+    display: block;
+    color: #8e9987;
+    margin-top: 12px;
+}
+
+.d14-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0,1fr)
+        minmax(0,1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.d14-card h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.d14-form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-bottom: 24px;
+}
+
+.d14-form label {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.d14-form textarea,
+.d14-form input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce3d5;
+    border-radius: 9px;
+    background: #fafbf8;
+    font: inherit;
+}
+
+.d14-form textarea:focus,
+.d14-form input:focus {
+    outline: 2px solid #a4b28c;
+}
+
+.d14-btn {
+    align-self: flex-start;
+    background: #65744b;
+    color: #fff;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.d14-btn:hover {
+    background: #414f31;
+}
+
+.d14-muted {
+    color: #86917e;
+    font-size: 12px;
+    margin: 8px 0 18px;
+}
+
+.d14-notice {
+    padding: 13px 16px;
+    border-radius: 9px;
+    background: #e7f4ea;
+    color: #43845a;
+    margin-bottom: 20px;
+}
+
+.d14-notice.d14-error {
+    background: #fbe9e9;
+    color: #be5656;
+}
+
+.d14-item {
+    border-top: 1px solid #e6eae0;
+    padding: 14px 0;
+}
+
+.d14-item p {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    line-height: 1.7;
+}
+
+.d14-item-top,
+.d14-file-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.d14-item small,
+.d14-file-row small {
+    display: block;
+    color: #97a28e;
+    font-size: 11px;
+}
+
+.d14-link-danger {
+    border: 0;
+    background: transparent;
+    color: #be5656;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.d14-link-danger:hover {
+    text-decoration: underline;
+}
+
+.d14-file-name {
+    display: block;
+    color: #52663b;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.d14-file-name:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+    .d14-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .d14-head,
+    .d14-card {
+        padding: 18px;
+    }
+
+    .d14-head h1 {
+        font-size: 24px;
+    }
+}
